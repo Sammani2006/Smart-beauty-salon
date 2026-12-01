@@ -1,0 +1,9 @@
+A001|A001|Sammani sankalpana|0714578964|Normal|Haircut & Styling|1500.0|2026-12-03|02:13 AM|Cancelled
+A002|A002|Sasindu|0711245786|Normal|Manicure & Pedicure|2500.0|2026-12-01|11:25 PM|Waiting
+A003|A003|Sam|0717896452|VIP|Hair Coloring|4500.0|2026-12-01|11:30 PM|Waiting
+A004|A004|Nira|0714521367|Normal|Facial Treatment|3500.0|2026-12-01|11:17 PM|Completed
+A005|A005|Bandara|0747894563|VIP|Bridal Makeup|15000.0|2026-12-01|10:17 PM|Completed
+A006|A006|san|0756435789|VIP|Glow Spa Package|6500.0|2026-12-01|11:54 PM|Completed
+A007|A007|yash|0789643456|VIP|Bridal Package|25000.0|2026-12-01|11:30 PM|Completed
+A008|A008|devon|07653254686|VIP|Bridal Makeup|15000.0|2026-12-01|11:45 PM|Completed
+A009|A009|Sammniii|0787546764|Normal|Facial Treatment|3500.0|2026-12-01|11:43 PM|Completed
